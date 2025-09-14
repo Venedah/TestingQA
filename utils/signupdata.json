@@ -1,0 +1,19 @@
+{
+    "url": "https://automationexercise.com",
+    "name": "playgrounds2",
+    "email": "playgrounds2@yopmail.com",
+    "password": "Test!123",
+    "loginUrl": "https://automationexercise.com/login",
+    "signupPageUrl": "https://automationexercise.com/signup",   
+    "title": "0",
+    "firstName": "John",
+    "lastName": "Doe",
+    "company": "Automation Playground",
+    "address": "123 Main Street",
+    "address2": "Apt 101",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94102",
+    "mobile": "123 456 7890"
+}
