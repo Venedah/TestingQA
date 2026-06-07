@@ -1,1 +1,1 @@
-# Project Name
+# Playwright QA Automation Project
